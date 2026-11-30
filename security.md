@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/MvQD94gJYZuyJiZXf">
+<a href="https://share.google/SnAj79l2MEhZLkbhk">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_APP-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white&labelColor=CC4400" alt="Download App" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/MvQD94gJYZuyJiZXf">
+<a href="https://share.google/SnAj79l2MEhZLkbhk">
   <img src="https://img.shields.io/badge/🚀_QUICK_START-FF7700?style=for-the-badge&logo=rocket&logoColor=white&labelColor=CC5F00" alt="Quick Start" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/MvQD94gJYZuyJiZXf">
+<a href="https://share.google/SnAj79l2MEhZLkbhk">
   <img src="https://img.shields.io/badge/📚_DOCS-FFAA00?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=CC8800" alt="Docs" height="45"/>
 </a>
 
@@ -154,13 +154,13 @@ Found a track that won't download? Have a feature request?
 
 <div align="center">
 
-<a href="https://share.google/MvQD94gJYZuyJiZXf">
+<a href="https://share.google/SnAj79l2MEhZLkbhk">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/MvQD94gJYZuyJiZXf">
+<a href="https://share.google/SnAj79l2MEhZLkbhk">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-FF5500?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/MvQD94gJYZuyJiZXf">
+<a href="https://share.google/SnAj79l2MEhZLkbhk">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-FFAA00?style=for-the-badge&logo=github&logoColor=black" height="35"/>
 </a>
 
